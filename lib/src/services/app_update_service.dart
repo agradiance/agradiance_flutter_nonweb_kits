@@ -1,11 +1,10 @@
 import 'dart:async';
 
-import 'package:agradiance_flutter_kits/src/widgets/custom_app_update_modal_sheet.dart';
+// import 'package:agradiance_flutter_kits/src/widgets/custom_app_update_modal_sheet.dart';
+import 'package:agradiance_flutter_nonweb_kits/src/widgets/custom_app_update_modal_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:new_version_plus/new_version_plus.dart';
 import 'package:new_version_plus/model/version_status.dart';
-
-import 'package:url_launcher/url_launcher.dart';
 
 enum DisplayMode { dialog, bottomSheet }
 
@@ -27,7 +26,6 @@ class AppUpdateService {
   Future<void> launch({
     required String appStoreLink,
     NewVersionPlus? newVersionPlus,
-    LaunchMode launchMode = LaunchMode.platformDefault,
   }) async {
     await (newVersionPlus ?? await AppUpdateService.instance.checkSS())
         .launchAppStore(appStoreLink);

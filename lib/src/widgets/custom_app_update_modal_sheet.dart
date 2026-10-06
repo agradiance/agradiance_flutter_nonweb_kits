@@ -1,10 +1,10 @@
 import 'package:agradiance_flutter_kits/gen/assets.gen.dart';
 import 'package:agradiance_flutter_kits/src/extensions/build_context_extension.dart';
 import 'package:agradiance_flutter_kits/src/extensions/text_extension.dart';
-import 'package:agradiance_flutter_kits/src/services/app_update_service.dart';
 import 'package:agradiance_flutter_kits/src/widgets/custom_button.dart';
 import 'package:agradiance_flutter_kits/src/widgets/failed_state_button.dart';
 import 'package:agradiance_flutter_kits/src/widgets/loading_state_widget.dart';
+import 'package:agradiance_flutter_nonweb_kits/agradiance_flutter_nonweb_kits.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:new_version_plus/model/version_status.dart';
